@@ -1,0 +1,20 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets, cookies, and local configuration
+.env
+.env.*
+cookies.txt
+cookies_anon.txt
+ig_cookies*.txt
+
+# Local backups and temporary artifacts
+SKILL.backup.md
+watch-*/
+*.log
+.DS_Store
+Thumbs.db

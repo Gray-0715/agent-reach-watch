@@ -1,0 +1,6 @@
+# Instagram Reel reader dependencies.
+# av is pinned below 19: PyAV 19 dropped the `metadata_errors` kwarg that
+# faster-whisper 1.2.1 passes to av.open(), which breaks transcription at runtime.
+faster-whisper==1.2.1
+yt-dlp==2026.10.26
+av<19
