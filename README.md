@@ -1,7 +1,7 @@
 # agent-reach-watch
 
 <p align="center">
-  <img src="docs/contact-sheet-demo.png" alt="Example 3x2 video contact sheet generated from Blender's open movie Sintel (CC BY)" width="780" />
+  <img src="docs/agent-reach-watch.webp" alt="Example 3x2 video contact sheet generated from Blender's open movie Sintel (CC BY)" width="780" />
 </p>
 
 **In plain English:** A read-only skill that lets AI coding agents read web/social links and actually *watch* videos by turning them into compact timestamped contact sheets and local speech transcripts.
